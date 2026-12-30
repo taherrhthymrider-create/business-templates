@@ -1,11 +1,9 @@
-# قوالب جاهزة مجانية لنشاطك | Free ready-made business templates
+# قوالب جاهزة لنشاطك | Ready-made business templates
 
-**جرّب الأداة | Try it: https://taherrhthymrider-create.github.io/free-business-templates/**
+**https://taherrhthymrider-create.github.io/business-templates/**
 
-أداة مجانية بالعربية والإنجليزية: اختر مجالك، املأ الفراغات، وانسخ النص. 24 قالبًا للمنشورات والريلز ورسائل العملاء، تعمل في المتصفح دون تسجيل.
+مجموعات قوالب مدفوعة للمنشورات والريلز ورسائل العملاء، ابتداءً من 5$. جرّب قالبين لكل مجال قبل الشراء.
 
-A free tool in Arabic and English: pick your field, fill in the blanks and copy the text. 24 templates for posts, reels and customer messages. It runs in the browser with no sign-up.
+Paid template kits for posts, reels and customer messages, from $5. Try two templates per field before you buy.
 
-**المجالات | Fields:** creators, real estate, freelancers, review replies, local launches, boutiques, WhatsApp replies, salons, cafés, restaurants, teachers, AI projects
-
-المجموعات الكاملة | Full kits: https://rhythmtaher.gumroad.com
+**Store | المتجر:** https://rhythmtaher.gumroad.com
