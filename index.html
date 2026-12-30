@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>قوالب جاهزة مجانية لنشاطك | Smart Digital Kits</title>
+<meta name="description" content="24 قالبًا مجانيًا بالعربية والإنجليزية للمطاعم والمقاهي والصالونات والعقارات والمستقلين والمعلمين. املأ الفراغات وانسخ.">
+<meta property="og:title" content="قوالب جاهزة مجانية | Free ready-made templates">
+<meta property="og:description" content="اختر مجالك، املأ الفراغات، وانسخ. Pick your field, fill in the blanks, copy.">
+<style>
+:root{--bg:#07122b;--p:#142542;--l:#33486c;--t:#f8f4ec;--m:#b5c6e2;--c:#8fc7ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.7 "Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif}
+.w{max-width:1040px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--l);padding-bottom:14px}
+header b{letter-spacing:.3px}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+#lang{background:none;border:1px solid var(--l);border-radius:10px;padding:6px 16px;min-height:44px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.35;margin:32px 0 6px;text-wrap:balance}
+.sub{color:var(--m);margin:0 0 26px;max-width:62ch}
+main{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+#list{display:grid;gap:8px}
+#list button{text-align:start;background:none;border:1px solid var(--l);border-radius:12px;padding:10px 14px;line-height:1.45;border-inline-start:5px solid var(--k)}
+#tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+#tabs button{background:none;border:1px solid var(--l);border-radius:999px;padding:6px 16px;min-height:44px}
+#tabs [aria-pressed=true]{background:var(--t);color:var(--bg)}
+#list [aria-pressed=true]{background:var(--p);border-color:var(--c)}
+.card{background:var(--p);border-radius:18px;padding:22px;min-width:0}
+h2{margin:0 0 14px;font-size:24px;line-height:1.4}
+#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+label{display:block;color:var(--m);font-size:15px}
+#fields input{width:100%;margin-top:4px;background:var(--bg);border:1px solid var(--l);border-radius:10px;padding:9px 12px;color:var(--t)}
+#out{background:#f8f4ec;color:#14213a;border-radius:12px;padding:16px;margin:18px 0 14px;overflow-wrap:anywhere;white-space:pre-wrap}
+#out mark{background:#cfe5ff;color:#0a4685;border-radius:4px;padding:0 3px}
+.go{background:var(--c);color:#07122b;border:0;border-radius:12px;padding:11px 24px;font-weight:700;min-height:48px;text-decoration:none;display:inline-block}
+.note{color:var(--m);font-size:15px;margin:14px 0 0}
+.buy{margin:28px 0;border:1px solid var(--l);border-radius:18px;padding:22px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.buy h2{margin:0}.buy p{margin:4px 0 0;color:var(--m);max-width:56ch}
+@media(max-width:760px){main{grid-template-columns:1fr}#list{display:flex;overflow-x:auto;padding:4px 4px 10px;margin:0 -4px}#list button{flex:0 0 auto}}
+</style>
+</head>
+<body><div class="w">
+<header><b dir="ltr">SMART DIGITAL KITS</b><button id="lang"></button></header>
+<h1 id="h"></h1><p class="sub" id="s"></p>
+<main><div id="list"></div>
+<section class="card"><div id="tabs"></div><h2 id="t"></h2><div id="fields"></div><div id="out"></div><button class="go" id="copy"></button><p class="note" id="n"></p></section></main>
+<section class="buy"><div><h2 id="bh"></h2><p id="bp"></p></div><a class="go" id="ba" target="_blank" rel="noopener"></a></section>
+</div>
+<script>
+const P=[
+["creator-hook-toolkit","#e9a3f3","صنّاع المحتوى","Creators","Creator Hook Toolkit: 20 هيكلًا لافتتاح الفيديوهات القصيرة، بالعربية والإنجليزية.","Creator Hook Toolkit: 20 short-video structures in Arabic and English.",[
+["افتتاحية «الخطأ الشائع»","كثيرون يفعلون [الخطأ الشائع] ثم يستغربون لماذا [النتيجة السيئة].\nالسبب بسيط: [السبب].\nجرّب بدلًا من ذلك [البديل]، وأخبرني في التعليقات بما حدث معك.","The common-mistake hook","Most people do [common mistake], then wonder why [bad result].\nThe reason is simple: [reason].\nTry [alternative] instead and tell me in the comments how it went."],
+["افتتاحية «قبل وبعد»","قبل [المدة] كنت [الوضع السابق].\nاليوم [الوضع الحالي].\nما تغيّر شيء واحد: [التغيير]. إليك كيف بدأت: [الخطوة الأولى].","The before-and-after hook","[Time period] ago, I was [previous situation].\nToday, [current situation].\nOne thing changed: [change]. Here is how I started: [first step]."]]],
+["property-video-kit","#a7d3b0","العقارات","Real estate","Property Video Kit: 15 فكرة ريلز للعقارات، بالعربية والإنجليزية.","Property Video Kit: 15 real estate reel ideas in Arabic and English.",[
+["جولة في 30 ثانية","اللقطة 1: واجهة العقار. «هذا [نوع العقار] في [المنطقة]».\nاللقطة 2: [أفضل غرفة]. «أكثر ما يميزه [الميزة]».\nاللقطة 3: [تفصيل عملي مثل المواقف أو الإطلالة].\nالختام: «المساحة [المساحة]، والسعر [السعر]. راسلنا لتحديد موعد زيارة».","30-second tour","Shot 1: the exterior. \"This is a [property type] in [area].\"\nShot 2: [best room]. \"What stands out is [feature].\"\nShot 3: [practical detail such as parking or view].\nClose: \"It is [size], listed at [price]. Message us to book a visit.\""],
+["وصف إعلان عقار","[نوع العقار] في [المنطقة]، بمساحة [المساحة] و[عدد الغرف] غرف.\nالمميزات: [ميزة 1]، [ميزة 2]، [ميزة 3].\nالقريب منه: [المرافق القريبة].\nالسعر: [السعر]. للمعاينة: [وسيلة التواصل].","Listing description","[Property type] in [area], [size], [number] rooms.\nHighlights: [feature 1], [feature 2], [feature 3].\nNearby: [nearby places].\nPrice: [price]. To view: [contact]."]]],
+["freelancer-proposal-kit","#c2b5ff","المستقلون","Freelancers","Freelancer Proposal Kit: 15 قالبًا للعروض ورسائل العملاء، بالعربية والإنجليزية.","Freelancer Proposal Kit: 15 bilingual templates for proposals and client messages.",[
+["عرض عمل قصير","مرحبًا [اسم العميل]،\nفهمت أنك تحتاج إلى [المطلوب] بهدف [الهدف].\nأقترح أن أسلّم: [المخرجات] خلال [المدة] مقابل [السعر].\nلا يشمل ذلك [خارج النطاق].\nإن كان مناسبًا، أبدأ يوم [تاريخ البدء].","Short proposal","Hi [client name],\nI understand you need [request] in order to [goal].\nI propose to deliver [deliverables] within [timeframe] for [price].\nThis does not include [out of scope].\nIf that works for you, I can start on [start date]."],
+["متابعة بعد عرض بلا رد","مرحبًا [اسم العميل]،\nأرسلت لك عرضًا بخصوص [المشروع] يوم [التاريخ]. هل لديك أسئلة عنه، أو هل تفضّل تعديل النطاق أو الموعد؟\nإن تغيّرت الأولويات فلا مشكلة، يكفيني رد قصير.","Follow-up after silence","Hi [client name],\nI sent you a proposal for [project] on [date]. Do you have any questions, or would you like to adjust the scope or timing?\nIf priorities have changed, that is fine. A short reply is enough."]]],
+["review-response-kit","#f4c477","الرد على التقييمات","Review replies","Review Response Kit: 18 ردًا على تقييمات العملاء، بالعربية والإنجليزية.","Review Response Kit: 18 business replies in Arabic and English.",[
+["رد على تقييم سلبي","شكرًا على ملاحظتك يا [اسم العميل]. نأسف لأن [المشكلة] لم تكن بالمستوى الذي توقعته.\nراجعنا الأمر، و[الإجراء المتخذ].\nنود أن نعالج ذلك معك مباشرة: [وسيلة التواصل].","Reply to a negative review","Thank you for telling us, [customer name]. We are sorry that [problem] fell short of what you expected.\nWe looked into it and [action taken].\nWe would like to put this right with you directly: [contact]."],
+["رد على تقييم إيجابي","شكرًا لك يا [اسم العميل]! سعدنا بأن [ما أعجبه] نال إعجابك، وسننقل كلامك إلى [الفريق أو الموظف].\nنراك قريبًا، وننصحك في زيارتك القادمة بـ[اقتراح].","Reply to a positive review","Thank you, [customer name]! We are glad you enjoyed [what they liked], and we will pass your words on to [team or staff member].\nSee you again soon. Next time, try [suggestion]."]]],
+["local-business-launch","#8fc7ff","إطلاق نشاط محلي","Local launch","Local Business Launch: خطة محتوى لمدة 14 يومًا، بالعربية والإنجليزية.","Local Business Launch: a 14-day social calendar in Arabic and English.",[
+["منشور إعلان الافتتاح","نفتتح [اسم النشاط] في [الموقع] يوم [التاريخ].\nستجدون عندنا [المنتج أو الخدمة].\nبمناسبة الافتتاح: [العرض وشروطه].\nساعات العمل: [الساعات]. من أول شخص ستحضره معك؟","Opening announcement","[Business name] opens in [location] on [date].\nCome in for [product or service].\nOpening offer: [offer and terms].\nHours: [hours]. Who are you bringing with you?"],
+["خطة أول 3 أيام","اليوم 1: قصة النشاط. لماذا بدأنا [اسم النشاط]: [السبب].\nاليوم 2: ما وراء الكواليس. صوّر [مشهد من التحضير] مع تعليق قصير.\nاليوم 3: سؤال للجمهور: «ما الذي تفتقدونه في [الحي أو المدينة]؟» وردّ على كل تعليق.","First 3 days plan","Day 1: your story. Why we started [business name]: [reason].\nDay 2: behind the scenes. Film [preparation scene] with a short caption.\nDay 3: ask your audience, \"What is missing in [neighbourhood or city]?\" and answer every comment."]]],
+["boutique-launch-kit","#f8a5b8","البوتيك والأزياء","Boutiques","Boutique Launch Kit: 15 نصًا للكشف عن المنتجات، بالعربية والإنجليزية.","Boutique Launch Kit: 15 product reveal scripts in Arabic and English.",[
+["كشف قطعة جديدة","المشهد 1: العلبة مغلقة. «وصلت القطعة التي سألتم عنها».\nالمشهد 2: لقطة قريبة لـ[القماش أو التفصيل].\nالمشهد 3: تنسيقها مع [القطعة المكملة].\nالختام: «[اسم القطعة] متوفرة بمقاسات [المقاسات] وسعر [السعر]. اكتبوا «أريدها» لنحجزها لكم».","New piece reveal","Scene 1: closed box. \"The piece you asked about is here.\"\nScene 2: close-up of [fabric or detail].\nScene 3: styled with [matching item].\nClose: \"[Item name] comes in [sizes] at [price]. Comment WANT and we will reserve yours.\""],
+["تعليق «إطلالتان بقطعة واحدة»","قطعة واحدة وإطلالتان:\nللنهار: [القطعة] مع [تنسيق النهار].\nللمساء: [القطعة] مع [تنسيق المساء].\nأيهما أقرب لذوقك، 1 أم 2؟","One piece, two looks caption","One piece, two looks:\nDay: [item] with [day styling].\nEvening: [item] with [evening styling].\nWhich is more you, 1 or 2?"]]],
+["customer-reply-kit","#74dfc6","ردود واتساب","WhatsApp replies","Customer Service Reply Kit: 20 قالب واتساب لخدمة العملاء، بالعربية والإنجليزية.","Customer Service Reply Kit: 20 WhatsApp templates in Arabic and English.",[
+["رد على سؤال السعر","أهلًا [اسم العميل]، سعر [المنتج] هو [السعر] ويشمل [ما يشمله].\nالتوصيل إلى [المنطقة]: [تكلفة التوصيل] خلال [المدة].\nهل أحجزه لك؟","Reply to a price question","Hi [customer name], [product] is [price] and includes [what is included].\nDelivery to [area]: [delivery cost], within [time].\nShall I reserve it for you?"],
+["اعتذار عن تأخر طلب","مرحبًا [اسم العميل]، نعتذر عن تأخر طلبك رقم [رقم الطلب]. السبب هو [السبب].\nالموعد الجديد: [الموعد].\nإن لم يناسبك، يمكننا [البديل]. ما الأفضل لك؟","Apology for a late order","Hi [customer name], we are sorry that order [order number] is late. The reason is [reason].\nNew delivery date: [date].\nIf that does not suit you, we can [alternative]. Which do you prefer?"]]],
+["salon-reels-kit","#bfaefc","الصالونات والحلاقة","Salons & barbers","Salon & Barber Reels: 15 فكرة فيديو، بالعربية والإنجليزية.","Salon & Barber Reels: 15 video concepts in Arabic and English.",[
+["ريل «قبل وبعد»","اللقطة 1: قبل. «طلب العميل: [الطلب]».\nاللقطة 2: خطوتان سريعتان من [الخدمة].\nاللقطة 3: النتيجة من [الزاوية].\nالنص: «استغرقت الجلسة [المدة]. احجز عبر [وسيلة الحجز]».\nتذكير: خذ موافقة العميل قبل النشر.","Before-and-after reel","Shot 1: before. \"The client asked for [request].\"\nShot 2: two quick steps of [service].\nShot 3: the result from [angle].\nText: \"The session took [time]. Book via [booking method].\"\nReminder: get the client's consent before posting."],
+["نصيحة سريعة للعناية","نصيحة من [اسم الصالون]: إذا كان [نوع الشعر أو المشكلة]، فتجنب [الخطأ].\nالأفضل [النصيحة] كل [التكرار].\nاحفظ الفيديو، واسألنا عن حالتك في التعليقات.","Quick care tip","A tip from [salon name]: if you have [hair type or concern], avoid [mistake].\nIt is better to [tip] every [frequency].\nSave this video and ask about your case in the comments."]]],
+["cafe-caption-kit","#e9b67c","المقاهي","Cafés","Cafe Caption Kit: 20 منشورًا للمقاهي، بالعربية والإنجليزية.","Cafe Caption Kit: 20 social posts in Arabic and English.",[
+["تعليق مشروب اليوم","مشروب اليوم: [اسم المشروب].\n[وصف الطعم في جملة]، ويناسبه [الحلوى أو الطبق].\nمتوفر حتى [الوقت] في [اسم المقهى].\nمع من ستشربه؟","Drink of the day","Drink of the day: [drink name].\n[One-line taste description], best with [dessert or snack].\nAvailable until [time] at [café name].\nWho are you sharing it with?"],
+["منشور سؤال للزبائن","سؤال يقسم زبائن [اسم المقهى]:\n[الخيار الأول] أم [الخيار الثاني]؟\nاكتبوا اختياركم، والفائز سيكون [المكافأة] يوم [اليوم].","Customer question post","The question that divides [café name]:\n[option 1] or [option 2]?\nTell us your pick. The winner becomes our [reward] on [day]."]]],
+["tabletalk-restaurant-reels","#76e9ca","المطاعم","Restaurants","TableTalk: 30 فكرة ريلز للمطاعم، بالعربية والإنجليزية.","TableTalk: 30 restaurant reels in Arabic and English.",[
+["ريل طبق الأسبوع","اللقطة 1: [أجمل لحظة في التحضير] دون كلام.\nاللقطة 2: الشيف: «السر في [المكوّن]».\nاللقطة 3: أول لقمة وردة الفعل.\nالتعليق: «[اسم الطبق] في [اسم المطعم] حتى [التاريخ]. مع من ستجربه؟»","Dish of the week reel","Shot 1: [best moment of preparation], no talking.\nShot 2: the chef says, \"The secret is [ingredient].\"\nShot 3: first bite and the reaction.\nCaption: \"[Dish name] at [restaurant name] until [date]. Who will you try it with?\""],
+["ريل من خلف المطبخ","الافتتاح: «الساعة [الوقت]، والمطبخ بدأ يومه».\nلقطات: [مهمة 1]، [مهمة 2]، [مهمة 3].\nالختام: «كل هذا قبل أن نفتح الباب الساعة [وقت الافتتاح]. احجز طاولتك: [وسيلة الحجز]».","Behind-the-kitchen reel","Open: \"It is [time] and the kitchen is already at work.\"\nShots: [task 1], [task 2], [task 3].\nClose: \"All this before we open at [opening time]. Book your table: [booking method].\""]]],
+["hxwlx","#9fd0ff","المعلمون","Teachers","حقيبة المعلم الذكي: 100 برومبت للمعلمين، بنسخة عربية ونسخة إنجليزية.","The Smart Teacher's Toolkit: 100 AI prompts for teachers, in an Arabic or English version.",[
+["برومبت: نشاط افتتاحي","اقترح 3 أنشطة افتتاحية مدتها [عدد الدقائق] دقائق لدرس [عنوان الدرس] للصف [الصف]. اجعل أحدها حركيًا والآخر بصريًا، ولا تستخدم إلا مواد متوفرة في الصف.","Prompt: starter activity","Suggest 3 starter activities of [number] minutes for a lesson on [topic], [grade]. Make one physical and one visual, using only materials found in a classroom."],
+["برومبت: أسئلة مراجعة","اكتب 5 أسئلة مراجعة عن [الموضوع] للصف [الصف]، من الأسهل إلى الأصعب، مع إجابة مختصرة لكل سؤال وتلميح لمن يتعثر.","Prompt: review questions","Write 5 review questions on [topic] for [grade], from easiest to hardest, with a short answer for each and a hint for students who get stuck."]]],
+["jmbxzvm","#e8c27a","مشاريع الذكاء الاصطناعي","AI projects","20 طريقة لاستخدام الذكاء الاصطناعي للعمل عبر الإنترنت: كتيّب بالعربية.","20 ways to use AI for online work: a booklet in Arabic.",[
+["برومبت: اختبار فكرة مشروع","قيّم فكرة مشروعي بصراحة: [الفكرة]. جمهوري: [الجمهور]. وقتي المتاح: [الساعات] أسبوعيًا، وميزانيتي: [الميزانية].\nاذكر أقوى سبب للنجاح، وأقوى سبب للفشل، وتجربة صغيرة أنفذها خلال أسبوع لأعرف إن كان هناك طلب حقيقي.","Prompt: test a project idea","Assess my project idea honestly: [idea]. My audience: [audience]. My time: [hours] a week. My budget: [budget].\nGive the strongest reason it could work, the strongest reason it could fail and one small test I can run in a week to see if there is real demand."],
+["برومبت: وصف منتج رقمي","اكتب وصفًا لمنتجي الرقمي [اسم المنتج] الموجّه إلى [الجمهور]. يحتوي على [المحتويات] ويساعدهم على [الفائدة].\nاستخدم 80 كلمة ولغة بسيطة، ولا تَعِد بأرباح أو نتائج مضمونة.","Prompt: digital product description","Write a description of my digital product, [product name], for [audience]. It contains [contents] and helps them [benefit].\nUse 80 words and plain language, and do not promise income or guaranteed results."]]]
+];
+const D=P.map(p=>({u:p[0],k:p[1],ar:[p[2],p[4],...p[6].map(x=>x.slice(0,2))],en:[p[3],p[5],...p[6].map(x=>x.slice(2))]}));
+const U={ar:{o:'English',h:'نص جاهز لنشاطك في دقيقة',s:'24 قالبًا مجانيًا للمنشورات والريلز ورسائل العملاء. اختر مجالك، املأ الفراغات، وانسخ. دون تسجيل.',c:'انسخ النص',d:'تم النسخ',f:'حدّد النص وانسخه يدويًا',n:'ما تكتبه هنا يبقى في متصفحك ولا يُرسل إلى أي جهة.',bh:'تريد المزيد؟',ba:'شاهد المجموعة الكاملة',T:'قوالب جاهزة مجانية لنشاطك | Smart Digital Kits'},
+en:{o:'العربية',h:'Ready-made text for your business in a minute',s:'24 free templates for posts, reels and customer messages. Pick your field, fill in the blanks and copy. No sign-up.',c:'Copy text',d:'Copied',f:'Select the text and copy it manually',n:'What you type stays in your browser and is not sent anywhere.',bh:'Want more?',ba:'See the full kit',T:'Free ready-made business templates | Smart Digital Kits'}};
+const $=i=>document.getElementById(i),q=new URLSearchParams(location.search);
+let l=q.get('lang')=='en'||(!q.get('lang')&&/^en/.test(navigator.language))?'en':'ar',i=Math.max(0,D.findIndex(d=>d.u==location.hash.slice(1))),j=0,v={};
+const tpl=()=>D[i][l][2+j],parts=()=>tpl()[1].split(/(\[[^\]]+\])/),key=p=>l+i+p;
+function out(){$('out').replaceChildren(...parts().map(p=>{if(p[0]!='[')return p;const x=(v[key(p)]||'').trim();if(x)return x;const m=document.createElement('mark');m.textContent=p;return m}))}
+function btn(t,on,f){const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',on);b.onclick=f;return b}
+function draw(){const u=U[l],d=D[i];document.documentElement.lang=l;document.documentElement.dir=l=='ar'?'rtl':'ltr';document.title=u.T;
+$('lang').textContent=u.o;$('lang').lang=l=='ar'?'en':'ar';for(const k of['h','s','n','bh','ba'])$(k).textContent=u[k];$('copy').textContent=u.c;$('bp').textContent=d[l][1];$('ba').href='https://rhythmtaher.gumroad.com/l/'+d.u;
+$('list').replaceChildren(...D.map((e,n)=>{const b=btn(e[l][0],n==i,()=>{const x=$('list').scrollLeft;i=n;j=0;try{history.replaceState(null,'','#'+D[i].u)}catch(_){}draw();$('list').scrollLeft=x;$('list').children[n].focus({preventScroll:true})});b.style.setProperty('--k',e.k);return b}));
+$('tabs').replaceChildren(...[0,1].map(n=>btn(d[l][2+n][0],n==j,()=>{j=n;draw();$('tabs').children[n].focus()})));
+$('t').textContent=d[l][0];
+$('fields').replaceChildren(...[...new Set(parts().filter(p=>p[0]=='['))].map(p=>{const a=document.createElement('label'),e=document.createElement('input');e.value=v[key(p)]||'';e.dir='auto';e.oninput=()=>{v[key(p)]=e.value;out()};a.append(p.slice(1,-1),e);return a}));out()}
+$('lang').onclick=()=>{l=l=='ar'?'en':'ar';draw()};
+$('copy').onclick=async()=>{const x=$('out').textContent;let ok=true;try{await navigator.clipboard.writeText(x)}catch(e){const r=document.createRange();r.selectNodeContents($('out'));const g=getSelection();g.removeAllRanges();g.addRange(r);ok=document.execCommand('copy')}$('copy').textContent=ok?U[l].d:U[l].f;setTimeout(()=>$('copy').textContent=U[l].c,2000)};
+draw();
+</script></body></html>
